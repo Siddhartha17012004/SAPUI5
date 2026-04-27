@@ -1,0 +1,50 @@
+{
+  "sap.card": {
+    "type": "Table",
+
+    "configuration": {
+      "destinations": {
+        "myDestination": {
+          "name": "northwind"
+        }
+      },
+      "parameters": {
+        "maxItems": {
+          "value": 10,
+          "type": "integer"
+        }
+      }
+    },
+
+    "data": {
+      "request": {
+        "url": "{{destinations.myDestination}}/V2/(S(l5dkgtgjdvqrb31bvg03vo2y))/OData/OData.svc/Products",
+        "parameters": {
+          "$format": "json",
+          "$top": "{parameters>/maxItems/value}",
+          "$orderby": "Price desc"
+        },
+        "headers": {
+          "Accept": "application/json"
+        }
+      }
+    },
+
+    "content": {
+      "data": {
+        "path": "/d/"
+      },
+
+      "maxItems": "{parameters>/maxItems/value}",
+
+      "row": {
+        "columns": [
+          { "title": "ID", "value": "{ID}" },
+          { "title": "Name", "value": "{Name}" },
+          { "title": "Description", "value": "{Description}" },
+          { "title": "Price", "value": "{Price}" }
+        ]
+      }
+    }
+  }
+}

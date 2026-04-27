@@ -1,0 +1,105 @@
+<mvc:View controllerName="project1.controller.nav"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.uxap"
+    xmlns:m="sap.m"
+    xmlns:layout="sap.ui.layout">
+
+<ObjectPageLayout id="ObjectPageLayout">
+
+    <!--  HEADER TITLE -->
+    <headerTitle>
+        <ObjectPageDynamicHeaderTitle>
+
+            <!-- Expanded -->
+            <expandedHeading>
+                <m:Title text="{Name}" wrapping="true"/>
+            </expandedHeading>
+
+            <!-- Snapped -->
+            <snappedHeading>
+                <m:FlexBox alignItems="Center">
+                    <m:Avatar src="{Image}" displaySize="S"
+                        class="sapUiTinyMarginEnd"/>
+                    <m:Title text="{Name}" wrapping="true"/>
+                </m:FlexBox>
+            </snappedHeading>
+
+            <!-- Description -->
+            <expandedContent>
+                <m:Text text="{description}"/>
+            </expandedContent>
+
+            <snappedContent>
+                <m:Text text="{description}"/>
+            </snappedContent>
+
+            <!-- Actions -->
+            <actions>
+                <m:Button text="Edit" type="Emphasized" press="onEditPress"/>
+                <m:Button text="Delete"/>
+            </actions>
+
+        </ObjectPageDynamicHeaderTitle>
+    </headerTitle>
+
+
+    <!-- 🔹 HEADER CONTENT -->
+    <headerContent>
+        <m:FlexBox wrap="Wrap">
+
+            <!-- Laptop Image -->
+            <m:Avatar src="{Image}" displaySize="L"
+                class="sapUiTinyMarginEnd"/>
+
+            <!-- Laptop Details -->
+            <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+                <m:ObjectStatus title="Name" text="{Name}"/>
+                <m:ObjectStatus title="Price" text="{Price} USD"/>
+                <m:ObjectStatus title="Availability" text="In Stock" state="Success"/>
+            </layout:VerticalLayout>
+
+            <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+                <m:ObjectStatus title="Description" text="{Description}"/>
+            </layout:VerticalLayout>
+
+            <!-- Rating -->
+            <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+                <m:ObjectStatus text="Average Rating"/>
+                <m:RatingIndicator value="{Rating}" maxValue="5"/>
+            </layout:VerticalLayout>
+
+        </m:FlexBox>
+    </headerContent>
+
+
+    <!-- 🔹 SECTIONS -->
+    <sections>
+
+        <ObjectPageSection title="Product Information">
+            <subSections>
+                <ObjectPageSubSection title="Details">
+                    <blocks>
+                        <m:Text text="{description}"/>
+                    </blocks>
+                </ObjectPageSubSection>
+            </subSections>
+        </ObjectPageSection>
+
+    </sections>
+    <sections>
+
+        <ObjectPageSection title="Product Rating">
+            <subSections>
+                <ObjectPageSubSection title="Reviews">
+                    <blocks>
+                        <m:RatingIndicator value="{Rating}" maxValue="5"/>
+                    </blocks>
+                </ObjectPageSubSection>
+            </subSections>
+        </ObjectPageSection>
+
+    </sections>
+
+</ObjectPageLayout>
+</mvc:View>
+

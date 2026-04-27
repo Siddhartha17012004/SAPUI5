@@ -1,0 +1,141 @@
+<mvc:View
+    controllerName="jcb.controller.Dashboard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+<VBox class="sapUiSmallMargin noRadius">
+
+    <!-- Page Title -->
+    <Title text="Display Open Parts Orders" level="H1" class="mainTitle" />
+
+    <!-- MAIN CONTAINER -->
+    <Panel width="80%" class="">
+
+        <!-- HEADER (BLACK BAR) -->
+        <headerToolbar>
+            <Toolbar style="Clear" class="blackHeader">
+                <Text text="List Orders" class="whiteText"/>
+                <ToolbarSpacer/>
+                
+            </Toolbar>
+        </headerToolbar>
+
+        <!-- CONTENT -->
+        <content>
+
+            <VBox class="sapUiSmallMargin">
+
+                <!-- Dealer -->
+                <HBox alignItems="Center" class="sapUiMediumMarginBottom" >
+                    <Label text="Dealer *" width="200px" class="largeFont"/>
+                    <Select width="400px" >
+                        <core:Item key="1" text="Select an option"/>
+                    </Select>
+                     
+
+                    <!-- Guide / Training -->
+                    <Button text="Guide / Training" class="customMargin"/>
+                </HBox>
+
+                <!-- Purchase Order -->
+                <HBox alignItems="Center" class="sapUiSmallMarginBottom">
+                    <Label text="Purchase Order No" width="200px" class="largeFont"/>
+                    <Input width="300px"/>
+                </HBox>
+
+                <!-- Reference Date -->
+                <HBox alignItems="Center" class="sapUiSmallMarginBottom">
+                    <Label text="Reference Date *" width="200px" class="largeFont"/>
+                    <DatePicker width="140px"/>
+                    <Text text="to" class="sapUiTinyMarginBegin sapUiTinyMarginEnd"/>
+                    <DatePicker width="140px"/>
+                    <Button 
+                        text="List Orders" 
+                        class="sapUiMediumMarginBegin greenButton largeFont" />
+                </HBox>
+
+                <!-- Checkbox -->
+                <HBox class="sapUiSmallMarginBottom">
+                    <Label width="200px"/>
+                    <CheckBox text="Backorder Only" class="largeFont"/>
+                </HBox>
+
+                <!-- Order Display -->
+                <HBox class="sapUiSmallMarginBottom">
+                    <Label text="Order Display" width="200px" class="largeFont"/>
+                </HBox>
+
+                <!-- Tabs + Button -->
+                <HBox 
+                    width="100%" 
+                    justifyContent="SpaceBetween" 
+                    alignItems="Center"
+                    class="sapUiSmallMarginTop sapUiSmallPadding boxBorder">
+
+                    <!-- LEFT SIDE: Tabs -->
+                    <SegmentedButton>
+                        <items>
+                            <SegmentedButtonItem text="Open Orders" class="sapUiTinyMarginBeginEnd"/>
+                            <SegmentedButtonItem text="Adverse Orders" class="sapUiTinyMarginBeginEnd"/>
+                            <SegmentedButtonItem text="Order Types" class="sapUiTinyMarginBeginEnd"/>
+                            <SegmentedButtonItem text="Create Discrepancy"/>
+                        </items>
+                    </SegmentedButton>
+
+                    <!-- RIGHT SIDE: Button -->
+                    <Button text="Reverse list"/>
+
+                </HBox>
+
+                <!-- Table Header -->
+                <HBox justifyContent="SpaceBetween" class="sapUiSmallMarginTop">
+                    <HBox alignItems="Center">
+                        <Select width="100px">
+                            <core:Item text="25"/>
+                        </Select>
+                        <Text text="records per page" class="sapUiTinyMarginBegin"/>
+                    </HBox>
+
+                    <HBox alignItems="Center">
+                        <Text text="Search:" class="sapUiTinyMarginEnd"/>
+                        <SearchField width="200px"/>
+                    </HBox>
+                </HBox>
+
+                <!-- Table -->
+                <Table  class="sapUiSmallMarginTop customTable">
+                    <columns>
+                        <Column><Text text="Document"/></Column>
+                        <Column><Text text="Purchase Order No"/></Column>
+                        <Column><Text text="Order Type"/></Column>
+                        <Column><Text text="Order Date"/></Column>
+                        <Column><Text text="Order Time"/></Column>
+                        <Column><Text text="Part No"/></Column>
+                        <Column><Text text="Description"/></Column>
+                        <Column><Text text="Order Qty"/></Column>
+                        <Column><Text text="Confirmed Qty"/></Column>
+                        <Column><Text text="Delivered Qty"/></Column>
+                        <Column><Text text="Net Value"/></Column>
+                        <Column><Text text="Order Line Status"/></Column>
+                        <Column><Text text="Status Message"/></Column>
+                    </columns>
+                </Table>
+
+                <!-- Footer -->
+                <HBox justifyContent="SpaceBetween" class="sapUiSmallMarginTop">
+                    <HBox>
+                        <Button text="Prev" icon="sap-icon://arrow-left"/>
+                        <Button icon="sap-icon://arrow-right" text="Next" class="sapUiTinyMarginBegin" press="onNextPress"/>
+                    </HBox>
+
+                    <Text text="Showing 0 to 0 of 0 entries"/>
+                </HBox>
+
+            </VBox>
+
+        </content>
+    </Panel>
+
+</VBox>
+</mvc:View>

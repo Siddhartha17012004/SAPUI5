@@ -1,0 +1,231 @@
+<mvc:View controllerName="project1.controller.View1"
+   	xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:fb="sap.ui.comp.filterbar"
+    xmlns:svm="sap.ui.comp.smartvariants">
+
+<Panel >
+	<headerToolbar>
+	    <OverflowToolbar >
+	         <Title >
+                          <Image 
+                        src="https://upload.wikimedia.org/wikipedia/commons/5/59/SAP_2011_logo.svg"
+                        height="30px"
+                        class="sapUiTinyMarginEnd"/>
+                </Title>
+				<ToolbarSpacer />
+              
+               <Button 
+                    text="Manage Products" 
+                    icon="sap-icon://navigation-down-arrow"
+                    type="Transparent"/>
+              
+
+                <Button icon="sap-icon://search" type="Transparent" press="onSearch"/>
+                <Button icon="sap-icon://bell" type="Transparent" press="onNotify"/>
+                <Button icon="sap-icon://overflow" type="Transparent"/>
+
+                <Avatar 
+                    displayShape="Circle"
+                    initials="SS"
+                    backgroundColor="Accent6"
+                    class="sapUiSmallMarginBegin"/>
+	    </OverflowToolbar>
+	</headerToolbar>
+</Panel>
+
+
+<f:DynamicPage class="pageBg">
+          
+     
+
+	<f:title>
+    <f:DynamicPageTitle>
+
+    
+
+        <!--  Toolbar as Header -->
+        <f:content>
+           
+
+            <!-- Variant Management below -->
+            <VariantManagement id="vm"
+			   
+                select="onSelect"
+                save="onSave"
+                manage="onManage"
+                selectedKey="2"
+                defaultKey="2"
+                showFooter="true"
+                popoverTitle="my Favorites">
+                 <VariantItem key="Standard" title="Standard"
+                        author="B"
+                        favorite="true"
+                        visible="true"
+                        executeOnSelect="false"
+                        rename="false"
+                        changeable="false"
+                        remove="false"
+                        sharing="Public" />
+              
+            </VariantManagement>
+
+        </f:content>
+
+    </f:DynamicPageTitle>
+</f:title>
+			<f:header>
+				<f:DynamicPageHeader>
+					<f:content>
+						<fb:FilterBar id="filterbar" persistencyKey="myPersKey" useToolbar="false" search=".onSearch" filterChange=".onFilterChange" afterVariantLoad=".onAfterVariantLoad">
+							<fb:filterGroupItems>
+                        <fb:FilterGroupItem name="Name" label="Name" groupName="Group1" visibleInFilterBar="true">
+                            <fb:control>
+
+                                <VBox>
+
+                                    <!-- Search Box -->
+                                    <SearchField 
+                                        width="100%"
+                                        liveChange=".onSearchName"
+                                        placeholder="Search" />
+
+                                </VBox>
+
+                            </fb:control>
+                        </fb:FilterGroupItem>
+								<fb:FilterGroupItem name="Main Category" label="Category" groupName="Group1" visibleInFilterBar="true">
+									<fb:control>
+										<MultiComboBox
+										name="Category"
+										selectionChange=".onSelectionChange"
+										selectedKeys="{Category}"
+										items="{
+											path: '/ProductCategories'
+										}">
+
+										<core:Item key="{key}" text="{name}"/>
+
+									</MultiComboBox>
+									</fb:control>
+								</fb:FilterGroupItem>
+
+								<fb:FilterGroupItem name="Average Ratting" label="Ratting" groupName="Group1" visibleInFilterBar="true">
+									<fb:control>
+										<MultiComboBox
+											name="Ratting"
+											selectionChange=".onSelectionChange"
+											items="{
+												path: '/ProductSuppliers',
+												templateShareable: true
+											}"
+										>
+											<core:Item key="{key}" text="{name}"/>
+										</MultiComboBox>
+									</fb:control>
+								</fb:FilterGroupItem>
+
+								<fb:FilterGroupItem name="Price" label="Price" groupName="Group1" visibleInFilterBar="true">
+									<fb:control>
+										<MultiComboBox
+											name="Price"
+											selectionChange=".onSelectionChange"
+											items="{
+												path: '/ProductSuppliers',
+												templateShareable: true
+											}"
+										>
+											<core:Item key="{key}" text="{name}"/>
+										</MultiComboBox>
+									</fb:control>
+								</fb:FilterGroupItem>
+
+
+							</fb:filterGroupItems>
+						</fb:FilterBar>
+					</f:content>
+				</f:DynamicPageHeader>
+			</f:header>
+			<f:content>
+
+                <VBox>
+    <!-- tool bar -->
+        <Toolbar class="sapUiSmallMarginTop">
+            <Title text="Manage Products (6)" level="H3"/>
+            <ToolbarSpacer/>
+            <Button text="Open in Tabs (3)" press="onOpenTabs"/>
+            <Button text="Create" press="onCreate"/>
+        </Toolbar>
+
+       <!-- table -->
+
+  
+				<Table
+                   itemPress="onRowClick"
+					id="table"
+                    mode="MultiSelect" 
+                    
+					inset="false"
+					items="{
+						path: '/ProductCollection'
+					}"
+
+                     >
+				
+					<columns>
+
+						<Column minScreenWidth="Tablet" demandPopin="true">
+							<Text text=""/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true">
+							<Text text="Name"/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true">
+							<Text text="Description"/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true">
+							<Text text="Ratting"/>
+						</Column>
+						<Column minScreenWidth="Tablet" demandPopin="true">
+							<Text text="Price"/>
+						</Column>
+                        <Column>
+                            <Text text=""/>
+                        </Column>
+					</columns>
+
+					<items>
+						<ColumnListItem vAlign="Middle"  type="Active">
+							<cells>
+                            <HBox alignItems="Center" justifyContent="Center">
+                            <Image 
+                                src="{Image}" 
+                                width="50px" 
+                                height="50px"
+                                class="sapUiTinyMarginEnd"
+                            />
+                        </HBox>
+								<ObjectIdentifier title="{Name}" text="{ProductId}" />
+								<Text text="{description}" />
+								<RatingIndicator maxValue="5g" value="{Rating}" iconSize="1.2rem" editable="false" />
+								<Text text="{Price}" />
+                                   <HBox alignItems="Center" class="sapUiTinyMarginEnd">
+                                        <Button 
+                                            text="Edit" 
+                                            type="Transparent"
+                                                                 
+                                            press="onEditPress"
+                                            class="editButton"
+                                        />
+                                       <core:Icon src="sap-icon://navigation-right-arrow" class="arrowIcon sapUiTinyMarginBegin"/>
+                                    </HBox>
+							</cells>
+						</ColumnListItem>
+					</items>
+				</Table>
+                  </VBox>
+			</f:content>
+		</f:DynamicPage>
+</mvc:View>

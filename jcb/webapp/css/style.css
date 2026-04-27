@@ -1,0 +1,324 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* dashboard */
+
+
+.blackHeader {
+    background-color: black !important;
+}
+
+.whiteText {
+    color: white !important;
+  
+}
+
+.boxBorder {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.customMargin {
+    margin-left: 740px;   /* for LTR layout */
+}
+
+
+
+/* Green Button */
+.greenButton .sapMBtnInner {
+    background-color: #28a745 !important;  /* green */
+    border-color: #28a745 !important;
+    color: white !important;
+}
+
+/* Hover effect */
+.greenButton .sapMBtnInner:hover {
+    background-color: #218838 !important;
+    border-color: #1e7e34 !important;
+}
+
+.mainTitle {
+    font-weight: bold;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;   /* space between title & box */
+    
+}
+
+.sapMPanel {
+    margin-top: 0; /* removes extra gap */
+}
+
+
+/* fontsize */
+
+
+/* For Select text */
+.largeFont .sapMSltLabel {
+    font-size: 16px !important;
+    color: black !important;
+}
+
+/* For dropdown list items */
+.sapMSelectListItem {
+    font-size: 16px !important;
+    color: black !important;
+}
+
+/* For Button text */
+.largeFont .sapMBtnInner {
+    font-size: 16px !important;
+    color: black !important;
+}
+
+/* For Label */
+.largeFont.sapMLabel {
+    font-size: 16px !important;
+    color: black !important;
+}
+
+
+/* TABLE CONTAINER */
+.customTable {
+    border: 1px solid #847f7f;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* HEADER ROW (BLACK) */
+.customTable .sapMListTblHeaderCell {
+    background-color: #2b2b2b94 !important;
+    color: white !important;
+    font-weight: bold;
+    font-size: 0.85rem;
+    padding: 8px;
+    border-right: 1px solid #444444a5;
+}
+
+/* HEADER TEXT */
+.customTable .sapMColumnHeader .sapMText {
+    color: white !important;
+}
+
+/* ROWS */
+.customTable .sapMListTblRow {
+    background-color: white;
+}
+
+/* ROW CELLS */
+.customTable .sapMListTblCell {
+    border-right: 1px solid #e0e0e0;
+    padding: 8px;
+    font-size: 0.8rem;
+}
+
+/* HOVER EFFECT */
+.customTable .sapMListTblRow:hover {
+    background-color: #f5f5f5;
+}
+
+/* NO DATA TEXT */
+.customTable .sapMListNoData {
+    text-align: left;
+    padding: 10px;
+    color: #666;
+}
+
+/* TABLE BORDER BOTTOM */
+.customTable .sapMListTbl {
+    border-bottom: 1px solid #ccc;
+}
+
+/* PAGINATION BUTTONS STYLE */
+.sapMBtn {
+    border-radius: 3px;
+}
+
+/* SEARCH FIELD ALIGNMENT */
+.sapMSF {
+    border-radius: 2px;
+}
+
+/* DROPDOWN STYLE */
+.sapMSelect {
+    border-radius: 2px;
+}
+
+/* "records per page" section */
+.sapMText {
+    font-size: 0.85rem;
+}
+
+
+/* Remove ALL rounded corners */
+.sapMBtn,
+.sapMInputBase,
+.sapMInput,
+.sapMSelect,
+.sapMPanel,
+.sapMSegB,
+.sapMSegBBtn,
+.sapMSearchField,
+.sapMListTbl,
+.sapMListTblHeaderCell,
+.sapMListTblCell,
+.sapMTable,
+.sapMPage,
+.sapMBar {
+    border-radius: 0 !important;
+}
+
+/* Panel (Box) sharp edges */
+.sapMPanel {
+    border-radius: 0 !important;
+}
+
+/* Buttons */
+.sapMBtnInner {
+    border-radius: 0 !important;
+}
+
+/* Input fields */
+.sapMInputBaseInner {
+    border-radius: 0 !important;
+}
+
+/* Select dropdown */
+.sapMSelectList,
+.sapMSelectListItem {
+    border-radius: 0 !important;
+}
+
+/* Segmented Button */
+.sapMSegBBtn {
+    border-radius: 0 !important;
+}
+
+/* Table */
+.customTable {
+    border-radius: 0 !important;
+}
+
+
+/* REMOVE rounded corners everywhere */
+.noRadius * {
+    border-radius: 0 !important;
+}
+
+/* INPUT FIELD → apply border ONLY to inner */
+.noRadius .sapMInputBaseInner {
+    border: 1px solid #ccc !important;
+}
+
+/* SELECT (dropdown) */
+.noRadius .sapMSelect > .sapMSelectTrigger {
+    border: 1px solid #ccc !important;
+}
+
+/* BUTTON → inner part only */
+.noRadius .sapMBtnInner {
+    border: 1px solid #ccc !important;
+}
+
+/* SEARCH FIELD */
+.noRadius .sapMSF > div {
+    border: 1px solid #ccc !important;
+}
+
+/* PANEL (outer box) */
+.noRadius .sapMPanel {
+    border: 1px solid #ccc !important;
+}
+
+/* TABLE */
+.customTable {
+    border: 1px solid #ccc;
+}
+
+
+
+
+
+/* Background */
+html, body, .sapUiBody {
+    background: linear-gradient(135deg, #e8f0f7, #ffffff);
+}
+
+/* Main container */
+.mainContainer {
+    padding: 20px;
+}
+
+/* Search bar */
+.searchBar {
+    margin-bottom: 20px;
+}
+
+/* Search field */
+.customSearch {
+    width: 260px;
+    margin-right: 15px;
+}
+
+.customSearch .sapMSF {
+    background: #ffffff;
+    border: 2px solid #d6dde8;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.customSearch .sapMSF:hover {
+    border-color: #0070f2;
+}
+
+.customSearch .sapMSF:focus-within {
+    border-color: #0070f2;
+    box-shadow: 0 0 8px rgba(0,112,242,0.3);
+}
+
+/* Table */
+.customTable {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Table header */
+.customTable .sapMColumnHeader {
+    background: linear-gradient(90deg, #0070f2, #00c6ff);
+}
+
+.customTable .sapMColumnHeader .sapMText {
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Rows */
+.customTable .sapMLIB:nth-child(even) {
+    background: #f4f7fb;
+}
+
+.customTable .sapMLIB:hover {
+    background: #e3f2fd;
+}
+
+/* Chart */
+.chartCard {
+    margin-top: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}

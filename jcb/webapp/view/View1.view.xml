@@ -1,0 +1,36 @@
+<mvc:View controllerName="jcb.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+    <Page showHeader="false" class="loginPage">
+<content>
+       <!--  HEADER  -->
+            <VBox class="topHeader">
+                    <Text text="Login" class="headerText"/>
+                    <HBox class="headerLine"/>
+            </VBox>
+            <VBox class="contentCenteringBox" fitContainer="true">
+                      <HBox class="mainWrapper" alignItems="Center" justifyContent="Center" width="100%">
+            <!--  LEFT (75%)  -->
+                            <VBox class="leftSection" alignItems="Center" justifyContent="Center">
+                            <Image src="controller/images/JCB-Portal-logo-Yellow-LARGE.png" class="logo"/>
+                            </VBox>
+            <!--  RIGHT (25%)  -->
+                            <VBox class="rightSection">
+                                    <Text text="Log in with your email and password:" class="title sapUiMediumMarginBegin"/>
+                                    <Label text="Email:" class="sapUiSmallMarginTop"/>
+                                    <Input class="input" width="330px" id="username"/>
+                                    <Label text="Password:" class="sapUiSmallMarginTop"/>
+                                    <Input type="Password" class="input" id="password"/>
+                                    <HBox justifyContent="SpaceBetween" class="row">
+                                    <CheckBox text="Keep me logged-in"/>
+                                    <Link text="Forgot Password ?"/>
+                                    </HBox>
+                                    <Button text="Log on" class="loginBtn" width="100%" press="onLogin"/>
+                                    <Text text="Help with Login" class="help"/>
+                            </VBox>
+                       </HBox>
+            </VBox>
+</content>
+    </Page>
+</mvc:View>

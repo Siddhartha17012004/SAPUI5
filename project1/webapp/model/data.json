@@ -1,0 +1,56 @@
+{
+  "ProductCategories": [
+    { "key": "1", "name": "In-Stocks" },
+    { "key": "2", "name": "Out of Stocks" }
+  ],
+  "ProductCollection": [
+    {
+      "ProductId": "P001",
+      "Name": "Laptop",
+      "description": "High performance laptop",
+      "Rating": 4,
+      "Price": "75000",
+      "Image": "https://png.pngtree.com/png-clipart/20250523/original/pngtree-modern-laptop-computer-with-screen-open-technology-digital-device-png-image_21059292.png"
+    },
+    {
+      "ProductId": "P002",
+      "Name": "Mobile",
+      "description": "Android smartphone",
+      "Rating": 5,
+      "Price": "155000",
+      "Image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSZngzAq3jN_frmCCwTFMmeQdv5MeRXYOHINk-lGSse3Z6BiodLbcDHOpKtpqENMfxuEYyUGhLGhoazHoPaRRgaAFkDMdU6vwYhum6ipOJnjSF450UL2a3xXhGghrM3bUS5_4Y5AX4&usqp=CAc"
+    },
+    {
+      "ProductId": "P003",
+      "Name": "Headphones",
+      "description": "Noise cancelling",
+      "Rating": 3,
+      "Price": "5000",
+      "Image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTmZ-afzPh2YNe9KEyMn6B2zxFSu-qtdCmSq8jmcEyeEoZ0eYGCW8PFHVCdqyS6MeMZqh53hNS4qhmByOVkZMfY8ka2JqNv"
+    },
+    {
+      "ProductId": "P004",
+      "Name": "Water Bottle",
+      "description": "Plastic bottle",
+      "Rating": 3,
+      "Price": "950",
+      "Image": "https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2026/MARCH/18/QO5Bk9vf_ad4f445409a242afa68d3b102c51f86c.jpg"
+    },
+    {
+      "ProductId": "P005",
+      "Name": "Fan",
+      "description": "Ceiling fan",
+      "Rating": 3,
+      "Price": "13000",
+      "Image": "https://whiteteak.com/media/catalog/product/c/f/cf3-10006_13__1.jpg"
+    },
+    {
+      "ProductId": "P006",
+      "Name": "Mac Studio",
+      "description": "M4 Max and M3 Ultra both feature a Neural Engine built for Apple Intelligence.",
+      "Rating": 5,
+      "Price": "323000",
+      "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwOYbnNNpwBcC3oc6WGAkCv-Dsfriuv3Dd4Q&s"
+    }
+  ]
+}

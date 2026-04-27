@@ -1,0 +1,256 @@
+/* Enter your custom styles here */
+
+
+.editButton {
+  margin-right: 30px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: white;
+  padding: 0 10px;
+}
+
+.editButton:hover {
+  background-color: #f3f4f6;
+}
+
+.arrowIcon {
+  font-size: 18px;
+  color: #94a3b8;
+}
+
+/* Edit button styling */
+.editButton {
+  border: 1px solid #d1d5db;   /* light gray border */
+  border-radius: 6px;
+  background-color: #ffffff;
+  padding: 0 10px;
+  font-size: 13px;
+  color: #333;
+}
+
+/* Hover effect */
+.editButton:hover {
+  background-color: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+/* Arrow icon styling */
+.arrowIcon {
+  font-size: 16px;
+  color: #94a3b8;   /* soft gray like screenshot */
+  cursor: pointer;
+}
+
+/* Optional: align nicely in table */
+.sapMListTblCell .sapMHBox {
+  gap: 6px; /* spacing between Edit and arrow */
+}
+
+
+/* Force background for entire page */
+.pageBg,
+.pageBg .sapFDynamicPageContent,
+.pageBg .sapFDynamicPage {
+  background-color: #141c28 !important;
+}
+
+
+/* 🌈 Overall Page Background */
+.sapUxAPObjectPageLayout {
+    background: linear-gradient(to right, #eef2f7, #ffffff);
+}
+
+/* 🧾 Header Title Styling */
+.sapUxAPObjectPageHeaderDetails {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* 🏷 Title Text */
+.sapMTitle {
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* 📦 Header Content Card Effect */
+.sapUxAPObjectPageHeaderContent {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1rem;
+    margin: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* 📊 Object Status (labels like Name, Price) */
+.sapMObjStatus {
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+
+/* ⭐ Rating Indicator */
+.sapMRI {
+    margin-top: 0.5rem;
+}
+
+/* 🔘 Buttons Styling */
+.sapMBtn {
+    border-radius: 20px;
+}
+
+.sapMBtnEmphasized {
+    background-color: #007aff;
+    border: none;
+}
+
+.sapMBtnEmphasized:hover {
+    background-color: #005ecb;
+}
+
+/* 📚 Sections Styling */
+.sapUxAPObjectPageSection {
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* 🧩 Subsection */
+.sapUxAPObjectPageSubSection {
+    background-color: #f9fbfd;
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+/* 🖼 Avatar Styling */
+.sapFAvatar {
+    border-radius: 12px;
+    border: 2px solid #e0e0e0;
+}
+
+/* ✨ Hover Effects */
+.sapUxAPObjectPageSection:hover {
+    transform: translateY(-2px);
+    transition: 0.2s ease;
+}
+
+/* 📱 Responsive spacing */
+.sapUiSmallMarginBeginEnd {
+    padding: 0.5rem;
+}
+
+
+/* 🌈 Page */
+.customPage {
+    background: linear-gradient(to right, #eef2f7, #ffffff);
+}
+
+/* 🧾 Header */
+.headerBox {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* 🖼 Image */
+.productImg {
+    border-radius: 12px;
+    border: 2px solid #eee;
+}
+
+/* 🏷 Name */
+.nameText {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* 📦 Sections */
+.sectionCard {
+    margin: 1rem;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* 📄 Subsection */
+.subSectionCard {
+    background: #f9fbfd;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+/* 📝 Form */
+.formCard {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+/* 🔤 Inputs */
+.inputField {
+    border-radius: 8px !important;
+}
+
+.inputField:focus {
+    border-color: #007aff !important;
+    box-shadow: 0 0 5px rgba(0,122,255,0.4);
+}
+
+/* 🧾 Text Area */
+.textArea {
+    border-radius: 8px;
+}
+
+/* 📏 Input Group */
+.inputGroup {
+    gap: 0.5rem;
+}
+
+/* 🔽 Select */
+.selectField {
+    border-radius: 8px;
+}
+
+/* 📤 Upload */
+.uploadBox {
+    border: 2px dashed #ccc;
+    border-radius: 10px;
+    padding: 0.5rem;
+    background: #fafafa;
+}
+
+/* ⭐ Rating */
+.ratingStar {
+    margin-top: 1rem;
+}
+
+/* 🔘 Buttons */
+.btnSave {
+    background-color: #007aff;
+    color: white;
+    border-radius: 20px;
+}
+
+.btnSave:hover {
+    background-color: #005ecb;
+}
+
+.btnDelete {
+    background-color: #e74c3c;
+    color: white;
+    border-radius: 20px;
+}
+
+.btnCancel {
+    border-radius: 20px;
+}
+
+/* 📌 Footer */
+.footerBar {
+    background: #fff;
+    border-top: 1px solid #eee;
+}

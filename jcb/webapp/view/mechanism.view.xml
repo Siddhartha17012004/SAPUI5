@@ -1,0 +1,90 @@
+<mvc:View
+    controllerName="jcb.controller.mechanism"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:viz="sap.viz.ui5.controls"
+    xmlns:viz.data="sap.viz.ui5.data"
+    xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds">
+
+    <VBox class="mainContainer">
+
+        <!-- Search Section -->
+        <HBox class="searchBar">
+            <SearchField 
+                id="citySearch"
+                class="customSearch"
+                placeholder="Search City"
+                search="onSearch"
+                liveChange="onSearch"/>
+
+            <SearchField 
+                id="deptSearch"
+                class="customSearch"
+                placeholder="Search Department"
+                search="onSearch"
+                liveChange="onSearch"/>
+        </HBox>
+
+        <!-- Table -->
+        <Table 
+            id="customerTable" 
+            class="customTable"
+            items="{/Employees}">
+            
+            <columns>
+                <Column><Text text="ID"/></Column>
+                <Column><Text text="Name"/></Column>
+                <Column><Text text="City"/></Column>
+                <Column><Text text="Department"/></Column>
+            </columns>
+
+            <items>
+                <ColumnListItem>
+                    <cells>
+                        <Text text="{ID}"/>
+                        <Text text="{Name}"/>
+                        <Text text="{City}"/>
+                        <Text text="{Department}"/>
+                    </cells>
+                </ColumnListItem>
+            </items>
+        </Table>
+
+        <!-- Donut Chart -->
+        <viz:VizFrame
+            id="donutChart"
+            class="chartCard"
+            vizType="donut"
+            width="100%"
+            height="400px"
+            vizProperties="{
+                            title: {
+                                    visible: false
+                                   }
+                           }">
+
+            <viz:dataset>
+                <viz.data:FlattenedDataset data="{/ChartData}">
+                    <viz.data:dimensions>
+                        <viz.data:DimensionDefinition 
+                            name="Department" 
+                            value="{Department}" />
+                    </viz.data:dimensions>
+
+                    <viz.data:measures>
+                        <viz.data:MeasureDefinition 
+                            name="Count" 
+                            value="{Count}" />
+                    </viz.data:measures>
+                </viz.data:FlattenedDataset>
+            </viz:dataset>
+
+            <viz:feeds>
+                <viz.feeds:FeedItem uid="size" type="Measure" values="Count"/>
+                <viz.feeds:FeedItem uid="color" type="Dimension" values="Department"/>
+            </viz:feeds>
+
+        </viz:VizFrame>
+
+    </VBox>
+</mvc:View>

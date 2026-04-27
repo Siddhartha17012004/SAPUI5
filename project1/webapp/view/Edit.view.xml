@@ -1,0 +1,182 @@
+<mvc:View controllerName="project1.controller.Edit"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.uxap"
+    xmlns:m="sap.m"
+    xmlns:u="sap.ui.unified"
+    xmlns:layout="sap.ui.layout"
+    xmlns:form="sap.ui.layout.form"
+    xmlns:core="sap.ui.core">
+
+<ObjectPageLayout id="ObjectPageLayout2" showFooter="true">
+
+    <!-- HEADER TITLE -->
+    <headerTitle>
+        <ObjectPageDynamicHeaderTitle>
+
+       
+            <!-- ACTIONS -->
+            <actions>
+                <m:Button text="Save" type="Emphasized" press="onSave"/>
+                <m:Button text="Delete" type="Reject" press="onDelete"/>
+            </actions>
+
+        </ObjectPageDynamicHeaderTitle>
+    </headerTitle>
+
+    <!-- HEADER CONTENT -->
+
+
+      <headerContent>
+    <m:FlexBox wrap="Wrap" alignItems="Center">
+
+        <!-- Image -->
+        <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+            <m:Image 
+                src="{Image}" 
+                width="100px" 
+                height="100px" 
+                decorative="false"/>
+        </layout:VerticalLayout>
+
+        <!-- Name -->
+        <layout:VerticalLayout class="sapUiSmallMarginBeginEnd">
+            <m:ObjectStatus title="Name" text="{Name}"/>
+        </layout:VerticalLayout>
+
+    </m:FlexBox>
+</headerContent>
+
+    <!-- 🔹 SECTION 1 : HEADER FORM -->
+    <sections>
+        <ObjectPageSection title="Header">
+            <subSections>
+                <ObjectPageSubSection>
+
+                    <blocks>
+                         <form:SimpleForm
+                            editable="true"
+                            layout="ResponsiveGridLayout">
+
+                            <!-- Image Upload -->
+                            <m:Label text="Upload Image"/>
+                            <m:VBox>
+                                <u:FileUploader
+                                    id="fileUploader"
+                                    name="myFileUpload"
+                                    uploadUrl="upload/"
+                                    tooltip="Upload your file"
+                                    uploadComplete="handleUploadComplete" />
+                                <m:Button
+                                    text="Upload"
+                                    press="handleUploadPress"/>
+                            </m:VBox>
+
+                            <!-- Name -->
+                            <m:Label text="Name"/>
+                            <m:Input value="{Name}"/>
+
+                            <!-- ID -->
+                            <m:Label text="ID"/>
+                            <m:Input value="{ID}"/>
+
+                            <!-- Price -->
+                            <m:Label text="Price"/>
+                            <m:HBox>
+                                <m:Input value="{Price}" width="70%"/>
+                                <m:Select>
+                                    <core:Item text="USD"/>
+                                    <core:Item text="INR"/>
+                                </m:Select>
+                            </m:HBox>
+
+                            <!-- Description -->
+                            <m:Label text="Description"/>
+                            <m:TextArea value="{description}" rows="2"/>
+
+                        </form:SimpleForm>
+                    </blocks>
+
+                </ObjectPageSubSection>
+            </subSections>
+        </ObjectPageSection>
+    </sections>
+
+    <!-- 🔹 SECTION 2 : PRODUCT INFO -->
+    <sections>
+        <ObjectPageSection title="Product Information">
+            <subSections>
+                <ObjectPageSubSection>
+
+                    <blocks>
+                        <form:SimpleForm layout="ResponsiveGridLayout">
+
+                            <m:Label text="Height"/>
+                            <m:HBox>
+                                <m:Input value="{Height}"/>
+                                <m:Select>
+                                    <core:Item text="CM"/>
+                                </m:Select>
+                            </m:HBox>
+
+                            <m:Label text="Weight"/>
+                            <m:HBox>
+                                <m:Input value="{Weight}"/>
+                                <m:Select>
+                                    <core:Item text="KG"/>
+                                </m:Select>
+                            </m:HBox>
+
+                            <m:Label text="Width"/>
+                            <m:HBox>
+                                <m:Input value="{Width}"/>
+                                <m:Select>
+                                    <core:Item text="CM"/>
+                                </m:Select>
+                            </m:HBox>
+
+                            <m:Label text="Depth"/>
+                            <m:HBox>
+                                <m:Input value="{Depth}"/>
+                                <m:Select>
+                                    <core:Item text="CM"/>
+                                </m:Select>
+                            </m:HBox>
+
+                        </form:SimpleForm>
+                    </blocks>
+
+                </ObjectPageSubSection>
+            </subSections>
+        </ObjectPageSection>
+    </sections>
+
+    <!-- section 3 -->
+
+
+<sections>
+        <ObjectPageSection title="Reviews">
+            <subSections>
+                <ObjectPageSubSection>
+
+                     <m:RatingIndicator value="{Rating}" maxValue="5" editable="true"/>
+
+                </ObjectPageSubSection>
+            </subSections>
+        </ObjectPageSection>
+    </sections>
+
+
+
+
+
+    <!-- FOOTER -->
+    <footer>
+        <m:OverflowToolbar>
+            <m:ToolbarSpacer/>
+            <m:Button text="Save" type="Emphasized" press="onSave"/>
+            <m:Button text="Cancel" press="onCancel"/>
+        </m:OverflowToolbar>
+    </footer>
+
+</ObjectPageLayout>
+</mvc:View>
